@@ -1,0 +1,120 @@
+============================Armstrong using pow=============================
+
+import 'dart:io';
+import 'dart:math';
+bool numArmstrong(int n)
+{
+    int temp=n;
+    int count = n.toString().length;
+    int ans=0;
+    while(temp>0)
+    {
+        int digit = temp % 10;
+        int power = pow(digit,count).toInt();
+        ans = ans + power ;
+        temp = temp ~/ 10;
+    }
+    if(n == ans)
+    {
+        return true;
+    }
+    else{
+        return false;
+    }
+}
+void main() {
+     print("enter number");
+    int input = int.parse(stdin.readLineSync()!);
+    if(numArmstrong(input))
+    {
+        print("number armstrong");
+    }
+    else
+    {
+         print("number not armstrong");
+    }
+  
+}
+===================================in sentence check each word is plaindome or not================
+import 'dart:io';
+import 'dart:math';
+bool numArmstrong(int n)
+{
+    int temp=n;
+    int count = n.toString().length;
+    int ans=0;
+    while(temp>0)
+    {
+        int digit = temp % 10;
+        int power = pow(digit,count).toInt();
+        ans = ans + power ;
+        temp = temp ~/ 10;
+    }
+    if(n == ans)
+    {
+        return true;
+    }
+    else{
+        return false;
+    }
+}
+void main() {
+     print("enter number");
+    int input = int.parse(stdin.readLineSync()!);
+    if(numArmstrong(input))
+    {
+        print("number armstrong");
+    }
+    else
+    {
+         print("number not armstrong");
+    }
+  
+}
+
+================sentence palindrome==========================
+import 'dart:io';
+bool isPalindrome(String n)
+{
+    String cleaned = n
+      .toLowerCase().replaceAll(' ', '');
+  String reverseWord = cleaned.split('').reversed.join('');
+ return cleaned==reverseWord;
+    
+}
+void main() {
+     print("enter sentence");
+    String n = stdin.readLineSync()!;
+   
+      if(isPalindrome(n.toLowerCase())) {
+          print("palindrome");
+      }
+      else{
+          print(" not palindrome");
+      }
+    
+  
+}
+=================sentence palindrome using word check==================
+void main() {
+  String sentence = "he is see is he";
+
+  List<String> words = sentence.split(" ");
+
+  List<String> reversedWords = words.reversed.toList();
+
+  bool isPalindrome = true;
+
+  for (int i = 0; i < words.length; i++) {
+    if (words[i] != reversedWords[i]) {
+      isPalindrome = false;
+      break;
+    }
+  }
+
+  if (isPalindrome) {
+    print("Word Palindrome Sentence");
+  } else {
+    print("Not a Word Palindrome");
+  }
+}
