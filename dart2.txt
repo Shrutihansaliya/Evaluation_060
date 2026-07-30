@@ -1,40 +1,4 @@
-============================Armstrong using pow=============================
 
-import 'dart:io';
-import 'dart:math';
-bool numArmstrong(int n)
-{
-    int temp=n;
-    int count = n.toString().length;
-    int ans=0;
-    while(temp>0)
-    {
-        int digit = temp % 10;
-        int power = pow(digit,count).toInt();
-        ans = ans + power ;
-        temp = temp ~/ 10;
-    }
-    if(n == ans)
-    {
-        return true;
-    }
-    else{
-        return false;
-    }
-}
-void main() {
-     print("enter number");
-    int input = int.parse(stdin.readLineSync()!);
-    if(numArmstrong(input))
-    {
-        print("number armstrong");
-    }
-    else
-    {
-         print("number not armstrong");
-    }
-  
-}
 ===================================in sentence check each word is plaindome or not================
 import 'dart:io';
 import 'dart:math';
